@@ -1,0 +1,23 @@
+.section-two {
+  padding-top: 50px;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+
+  align-items: center;
+}
+
+.section-two__bloc {
+  flex-grow: 1;
+  width: 150px;
+}
+.section-two__bloc img {
+  width: 100%;
+}
+.section-two__bloc text {
+  width: 100%;
+}
+
+.foot {
+  margin-left: 50%;
+}

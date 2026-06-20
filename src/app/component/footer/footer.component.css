@@ -1,0 +1,13 @@
+.foot {
+  color: white;
+  background-color: black;
+  width: 100%;
+  display: flex;
+}
+.text {
+  justify-items: center;
+  align-items: center;
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+}

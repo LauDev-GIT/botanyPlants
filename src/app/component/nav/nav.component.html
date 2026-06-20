@@ -1,0 +1,119 @@
+<!--<p>nav works!</p>
+<header class="navbar navbar-expand-md navbar-dark fixed-top nga-navbar">
+  <nav class="container">
+    <a
+      class="navbar-brand"
+      alt="Acceuil"
+      aria-label="Bibliotheque"
+      routerLink="/"
+      href="/"
+    >
+          <img src="../../../assets/images/Bibliotheque.png" alt="bb" />-->
+
+<!--  <img src="{{ logoPath }}" width="100" height="50" alt="Bibliotheque" />
+    </a>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+          <a
+            routerLink="/home"
+            routerLinkActive="active"
+            class="nav-link"
+            aria-current="page"
+          >
+            Welcome
+          </a>
+        </li>
+        <li>
+          <a
+            routerLink="/plants"
+            routerLinkActive="active"
+            class="nav-link"
+            aria-current="page"
+            >The plants
+          </a>
+        </li>
+
+        <li>
+          <a
+            routerLink="/login"
+            routerLinkActive="active"
+            class="nav-link"
+            aria-current="page"
+            >Login
+          </a>
+        </li>
+        <li>
+          <a
+            routerLink="/registration"
+            routerLinkActive="active"
+            class="nav-link"
+            aria-current="page"
+          >
+            registration
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+-->
+
+<!--START : header -->
+<header class="header">
+  <div class="header__container flux">
+    <!--<img src="../../../assets/images/Bibliotheque.png" alt="bb" />-->
+    <img src="{{ logoPath }}" width="100" height="50" alt="Bibliotheque" />
+
+    <nav>
+      <ul class="header__list-link">
+        <li class="header__link">
+          <a
+            routerLink="/home"
+            routerLinkActive="active"
+            class="nav-link"
+            aria-current="page"
+            >Welcome</a
+          >
+        </li>
+
+        <li class="header__link">
+          <a
+            routerLink="/plants"
+            routerLinkActive="active"
+            class="nav-link"
+            aria-current="page"
+            >The plants
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <div class="header__quick-actions">
+      <button class="button" type="button">
+        <!--Ajouter votre établissement-->
+        <a
+          routerLink="/registration"
+          routerLinkActive="active"
+          class="nav-link"
+          aria-current="page"
+        >
+          registration
+        </a>
+      </button>
+
+      <button class="button button--black" type="button">
+        <!--Se connecter-->
+        <a
+          routerLink="/login"
+          routerLinkActive="active"
+          class="nav-link"
+          aria-current="page"
+          >Login
+        </a>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!--END : header-->

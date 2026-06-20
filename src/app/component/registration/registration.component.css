@@ -1,0 +1,53 @@
+.form-card,
+.face-snap-card {
+  box-sizing: border-box;
+  width: 50%;
+  margin: 20px auto;
+  padding: 50px 30px;
+  box-shadow: lightgray 4px 4px 20px;
+}
+
+/*
+ce css concerne le cote reactif du formulaire
+        debut tout en ajoutant le css du dessus 
+        */
+.face-snap-card {
+  img {
+    width: 100%;
+  }
+  .h2 {
+    margin-bottom: 0;
+  }
+  .p {
+    font-weight: 300;
+    font-size: 16px;
+  }
+}
+
+/*
+ce css concerne le cote reactif du formulaire
+        fin
+        */
+.form-group {
+  margin: 10px auto;
+  width: 88%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.input,
+textarea {
+  width: 50%;
+}
+.action-buttons {
+  width: 100%;
+}
+.button {
+  display: flex;
+  margin: 20px auto;
+  /*
+  border-radius: 5px;*/
+}
+.foot {
+  margin-left: 50%;
+}
